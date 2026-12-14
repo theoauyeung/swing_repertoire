@@ -12,7 +12,7 @@ import json
 import numpy as np
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data"
 KEY = ["batter_id", "batter_stand"]
 SEASONS = [2024, 2025]

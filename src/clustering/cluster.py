@@ -16,7 +16,7 @@ import numpy as np
 import pandas as pd
 from sklearn.mixture import GaussianMixture
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data"
 
 FEATURES = ["swing_path_tilt", "swing_length", "bat_speed",

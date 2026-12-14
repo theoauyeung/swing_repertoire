@@ -156,8 +156,8 @@ experiments/best_params.*.json
 !README.md
 !docs/project_resume.md
 
-# Local-only scripts: data pulls, DB access, presentation helpers
-src/uncommited/
+# Local-only scripts: data pulls, DB access, presentation helpers, frozen reference JSONs
+src/**/uncommited/
 
 # Paper drafts — never commit
 *.pdf

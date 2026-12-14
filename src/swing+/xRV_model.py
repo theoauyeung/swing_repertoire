@@ -14,7 +14,7 @@ import pandas as pd
 from sklearn.metrics import log_loss, roc_auc_score, root_mean_squared_error, r2_score
 from xgboost import XGBClassifier, XGBRegressor
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data"
 MODEL_DIR = DATA / "xrv_models"
 HELD_OUT_SEASON = 2026

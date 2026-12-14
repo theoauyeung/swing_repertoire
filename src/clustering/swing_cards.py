@@ -17,7 +17,7 @@ plt.rcParams.update({
     'font.sans-serif': ['Arial', 'DejaVu Sans'],
 })
 
-ROOT  = next(p for p in [Path(__file__).parents[2], Path.cwd(), Path.cwd().parent]
+ROOT  = next(p for p in [Path(__file__).parents[3], Path.cwd(), Path.cwd().parent, Path.cwd().parent.parent]
              if (p / 'data').exists())
 DATA  = ROOT / 'data'
 PLOTS = ROOT / 'results' / 'plots'

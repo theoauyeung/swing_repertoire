@@ -39,10 +39,13 @@ import pandas as pd
 from sklearn.model_selection import KFold
 from xgboost import XGBClassifier, XGBRegressor
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data"
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(Path(__file__).resolve().parent / "uncommited"))
+sys.path.insert(0, str(ROOT / "src" / "adjustability"))
+sys.path.insert(0, str(ROOT / "src" / "swing+"))
+sys.path.insert(0, str(ROOT / "src" / "pipeline" / "uncommited"))
 
 import db                                                            # noqa: E402  # type: ignore
 import pitch_controls as pc                                          # noqa: E402  # type: ignore
